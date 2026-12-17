@@ -20,7 +20,6 @@ public class Ejercicio04 {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
         entrada.useLocale(Locale.US);
-        
 
         double[] promedios = {10, 10, 9.1, 7, 6.1, 4, 8};
         String[] estudiantes = {"Kimberly Gonzalez", "Mark Hogan",
@@ -29,7 +28,6 @@ public class Ejercicio04 {
         String[] promediosCualitativos = new String[7];
         String cadenaFinal = "";
 
-        // Generar el promedio cualitativo de cada estudiante
         for (int i = 0; i < promedios.length; i++) {
             if (promedios[i] >= 0 && promedios[i] < 6) {
                 promediosCualitativos[i] = "Regular";
@@ -40,7 +38,6 @@ public class Ejercicio04 {
             }
         }
 
-        // Armar el reporte
         for (int i = 0; i < estudiantes.length; i++) {
             cadenaFinal = String.format("%s%s promedio: %.2f "
                     + "promedio cualitativo %s\n",
@@ -51,6 +48,5 @@ public class Ejercicio04 {
         System.out.printf("%s", cadenaFinal);
 
     }
-
 
 }

@@ -24,8 +24,7 @@ public class Ejercicio05 {
         int[] ventas = new int[5];
         String reporte = "";
 
-        String[] dias = {"Lunes","Martes", "Miércoles", "Jueves", "Viernes"};
-        
+        String[] dias = {"Lunes", "Martes", "Miércoles", "Jueves", "Viernes"};
 
         for (int i = 0; i < ventas.length; i++) {
             System.out.printf("Ingrese el valor de ventas del día %s\n",
@@ -46,6 +45,5 @@ public class Ejercicio05 {
 
         System.out.printf("%s", reporte);
     }
-
 
 }
