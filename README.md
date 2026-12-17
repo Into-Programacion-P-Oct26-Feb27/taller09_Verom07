@@ -1,3 +1,5 @@
+# Nombres
+## Alexander Maza y Verónica Medina
 # Taller 9 (Laboratorio)
 ## Construcción de programas usando arreglos unidimensionales
 
