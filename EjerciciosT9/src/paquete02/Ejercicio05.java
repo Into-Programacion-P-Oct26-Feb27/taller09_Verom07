@@ -22,14 +22,10 @@ public class Ejercicio05 {
         entrada.useLocale(Locale.US);
 
         int[] ventas = new int[5];
-        String[] dias = new String[5];
         String reporte = "";
 
-        dias[0] = "Lunes";
-        dias[1] = "Martes";
-        dias[2] = "Miércoles";
-        dias[3] = "Jueves";
-        dias[4] = "Viernes";
+        String[] dias = {"Lunes","Martes", "Miércoles", "Jueves", "Viernes"};
+        
 
         for (int i = 0; i < ventas.length; i++) {
             System.out.printf("Ingrese el valor de ventas del día %s\n",
