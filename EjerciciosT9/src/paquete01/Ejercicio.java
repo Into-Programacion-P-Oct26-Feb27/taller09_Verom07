@@ -12,46 +12,36 @@ import java.util.Scanner;
  * @author reroes
  */
 public class Ejercicio {
-        public static void main(String[] args) {
+
+    public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
         entrada.useLocale(Locale.US);
-        
+
         int tamanio;
 
-        System.out.println("Ingrese el número de elmentos que desea ingresar:");
+        System.out.println("Ingrese el número de elementos que desea ingresar:");
         tamanio = entrada.nextInt();
-        int[] arreglo1 = new int[tamanio];
-        
-        int suma = 0;
-        double promedio;
-        String acumulador = "";
-        
-        
+        entrada.nextLine();
+
+        String[] marca = new String[tamanio];
         String valor;
-        for (int i = 0; i < arreglo1.length; i++) {
+        String acumulador = "Marcas:\n"; 
+
+        for (int i = 0; i < marca.length; i++) {
             System.out.println("Ingrese la marca de carro que desee:");
             valor = entrada.nextLine();
-            char inicial = valor.charAt(0);
-            String inicialDos = String.valueOf(inicial); 
-            if (inicialDos.equals("A")) {
-                
-            }
-            
-        }
 
-        for (int i = 0; i < arreglo1.length; i++) {
-            suma = suma + arreglo1[i];
-            acumulador = String.format("%sSubíndice o Índice %d, "
-                    + "con valor %d\n",
-                    acumulador, i, arreglo1[i]);
+            char inicial = valor.charAt(0);
+            String inicialDos = String.valueOf(inicial).toUpperCase();
+            if (inicialDos.equals("A") || inicialDos.equals("C") || inicialDos.equals("T")) {
+                System.out.println("Ingrese la marca de nuevo");
+                i--;
+            } else {
+                marca[i] = valor;
+                acumulador = String.format("%s%d. %s\n", acumulador, (i+1), marca[i]);
+            }
         }
-        acumulador = String.format("%sLa suma total es: %d\n",
-                acumulador, suma);
-        promedio = (double) suma / arreglo1.length;
-        
-        acumulador = String.format("%sPromedio: %.2f\n", acumulador, promedio);
-        System.out.printf("%s\n",
-                acumulador);
-        }
+        System.out.printf("%s",acumulador); 
+    }
 
 }
